@@ -2,7 +2,7 @@
   description = "A bunch of useful scripts";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/release-26.11";
     flake-utils.url = "github:numtide/flake-utils";
 
     git-hooks = {
