@@ -14,7 +14,7 @@
       pkgs.black
       pkgs.texlab
       pkgs.marksman
-      pkgs.python312Packages.python-lsp-server
+      pkgs.python314Packages.python-lsp-server
       pkgs.nil
       pkgs.nixfmt-rfc-style
     ];
