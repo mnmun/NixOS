@@ -234,8 +234,10 @@
           formatter = {
             command = "prettier";
             args = [
-              "--plugin=prettier-plugin-jinja-template"
-              "--parser=jinja-template"
+              "--plugin"
+              "${pkgs.prettier-plugin-jinja-template}/lib/node_modules/prettier-plugin-jinja-template/dist/index.js"
+              "--parser"
+              "jinja-template"
             ];
           };
         }
