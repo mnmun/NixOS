@@ -235,7 +235,7 @@
             command = "prettier";
             args = [
               "--plugin"
-              "${pkgs.prettier-plugin-jinja-template}/lib/node_modules/prettier-plugin-jinja-template/dist/index.js"
+              "${pkgs.prettier-plugin-jinja-template}/lib/node_modules/prettier-plugin-jinja-template/lib/index.js"
               "--parser"
               "jinja-template"
             ];
