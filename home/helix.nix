@@ -3,20 +3,21 @@
   programs.helix = {
     enable = true;
     package = helix.packages."${pkgs.system}".helix;
-    extraPackages = [
-      pkgs.rustc
-      pkgs.rust-analyzer
-      pkgs.rustfmt
-      pkgs.clippy
+    extraPackages = with pkgs; [
+      rustc
+      rust-analyzer
+      rustfmt
+      clippy
 
-      # pkgs.rustup
-      pkgs.gcc # for rust lsp in helix
-      pkgs.black
-      pkgs.texlab
-      pkgs.marksman
-      pkgs.python314Packages.python-lsp-server
-      pkgs.nil
-      pkgs.nixfmt-rfc-style
+      # rustup
+      gcc # for rust lsp in helix
+      black
+      texlab
+      marksman
+      python314Packages.python-lsp-server
+      nil
+      nixfmt-rfc-style
+      prettier
     ];
     settings = {
       theme = "gruvbox";
