@@ -17,9 +17,6 @@
       python314Packages.python-lsp-server
       nil
       nixfmt-rfc-style
-
-      prettier
-      prettier-plugin-jinja-template
     ];
     settings = {
       theme = "gruvbox";
@@ -234,6 +231,8 @@
           formatter = {
             command = "prettier";
             args = [
+              "NODE_PATH=${pkgs.prettier}/lib/node_modules"
+              "${pkgs.prettier}/bin/prettier"
               "--plugin"
               "${pkgs.prettier-plugin-jinja-template}/lib/node_modules/prettier-plugin-jinja-template/lib/index.js"
               "--parser"
