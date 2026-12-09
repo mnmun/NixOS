@@ -17,7 +17,9 @@
       python314Packages.python-lsp-server
       nil
       nixfmt-rfc-style
+
       prettier
+      prettier-plugin-jinja-template
     ];
     settings = {
       theme = "gruvbox";
@@ -232,8 +234,8 @@
           formatter = {
             command = "prettier";
             args = [
-              "--parser"
-              "html"
+              "--plugin=prettier-plugin-jinja-template"
+              "--parser=jinja-template"
             ];
           };
         }
