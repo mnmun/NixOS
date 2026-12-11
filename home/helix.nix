@@ -174,7 +174,7 @@
           name = "cpp";
           formatter = {
             command = "clang-format";
-            args = [ "--style=Google" ];
+            args = [ "--style=LLVM" ];
           };
           indent = {
             tab-width = 4;
