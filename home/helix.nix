@@ -11,6 +11,7 @@
 
       # rustup
       gcc # for rust lsp in helix
+      clang-tools
       black
       texlab
       marksman
