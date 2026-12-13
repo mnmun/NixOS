@@ -18,6 +18,7 @@
       python314Packages.python-lsp-server
       nil
       nixfmt-rfc-style
+      kdePackages.qtdeclarative
     ];
     settings = {
       theme = "gruvbox";
@@ -150,8 +151,18 @@
       };
     };
     languages = {
-      language-server.rust-analyzer.config = {
-        check.command = "clippy";
+      language-server = {
+        rust-analyzer.config = {
+          check.command = "clippy";
+        };
+
+        qmlls = {
+          command = "qmlls";
+          args = [
+            "--build-dir"
+            "build"
+          ];
+        };
       };
       language = [
         {
@@ -249,6 +260,14 @@
               "--parser"
               "css"
             ];
+          };
+        }
+        {
+          name = "qml";
+          language-servers = [ "qmlls" ];
+          indent = {
+            tab-width = 4;
+            unit = "    ";
           };
         }
       ];
