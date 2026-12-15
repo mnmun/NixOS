@@ -24,6 +24,15 @@
       };
     };
 
+    gallery = {
+      url = "github:mnmun/gallery/main";
+      inputs = {
+        nixpkgs.follows = "nixpkgs";
+        flake-utils.follows = "flake-utils";
+        git-hooks.follows = "git-hooks";
+      };
+    };
+
     scripts = {
       url = "./scripts";
       inputs = {
@@ -53,6 +62,7 @@
       home,
       scripts,
       keek,
+      gallery,
       ...
     }:
     let
@@ -68,6 +78,7 @@
               stateVersion
               scripts
               keek
+              gallery
               ;
           };
           modules = [

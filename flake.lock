@@ -34,6 +34,33 @@
         "type": "github"
       }
     },
+    "gallery": {
+      "inputs": {
+        "flake-utils": [
+          "flake-utils"
+        ],
+        "git-hooks": [
+          "git-hooks"
+        ],
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797332742,
+        "narHash": "sha256-1TPwftFNWMi1wqSiMKil935KCj+oiGCeueSf8Fe9mhM=",
+        "owner": "mnmun",
+        "repo": "gallery",
+        "rev": "5ae736fa84dd478516ce008784f9b66ba345a4d8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mnmun",
+        "ref": "main",
+        "repo": "gallery",
+        "type": "github"
+      }
+    },
     "git-hooks": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -183,6 +210,7 @@
     "root": {
       "inputs": {
         "flake-utils": "flake-utils",
+        "gallery": "gallery",
         "git-hooks": "git-hooks",
         "helix": "helix",
         "home": "home",

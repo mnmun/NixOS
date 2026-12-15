@@ -4,6 +4,7 @@
   stateVersion,
   scripts,
   keek,
+  gallery,
   ...
 }:
 {
@@ -63,6 +64,7 @@
     systemPackages = [
       scripts.packages.${system}.default
       keek.packages.${system}.default
+      gallery.packages.${system}.default
       pkgs.kdePackages.networkmanager-qt
     ];
 
